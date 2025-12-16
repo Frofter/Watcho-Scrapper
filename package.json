@@ -1,0 +1,14 @@
+{
+  "name": "my_api",
+  "version": "1.0.0",
+  "description": "to fetch data from watcho",
+  "main": "index.js",
+  "type": "module",
+  "author": "Frofter",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.8",
+    "cheerio": "^1.0.0-rc.12",
+    "express": "^4.19.2"
+  }
+}
